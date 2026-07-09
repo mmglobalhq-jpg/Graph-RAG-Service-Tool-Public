@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pypdf
+docling
+sentence-transformers
+python-docx
+beautifulsoup4
+openpyxl
+python-pptx
+lxml
